@@ -1,0 +1,4 @@
+[ ] Buy groceries
+[DONE] Buy groceries
+[ ] Complete Python assignment
+[ ] Read a book
